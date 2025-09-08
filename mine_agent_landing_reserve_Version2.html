@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Mineエージェント | 面談予約 - Ann株式会社</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Arial, 'Yu Gothic', sans-serif;
+      background: linear-gradient(135deg, #f7faff 0%, #e6f2ff 100%);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 480px;
+      margin: 48px auto;
+      background: #fff;
+      box-shadow: 0 4px 32px rgba(80, 80, 108, 0.12);
+      border-radius: 18px;
+      padding: 38px 26px;
+      border: 1px solid #e1eafc;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      margin-right: 10px;
+    }
+    .logo-text {
+      font-size: 1.33em;
+      color: #349af3;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    .service-text {
+      color: #349af3;
+      font-size: 1em;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: 1.6em;
+      text-align: center;
+      color: #349af3;
+      margin-bottom: 14px;
+      letter-spacing: 1px;
+    }
+    .caption {
+      text-align: center;
+      color: #2b518c;
+      margin-bottom: 32px;
+      font-size: 1.08em;
+    }
+    form {
+      margin: 30px 0 10px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    label {
+      font-weight: 500;
+      color: #349af3;
+      margin-bottom: 5px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #bfc2d4;
+      font-size: 1em;
+      background: #f7f8fc;
+      transition: border-color 0.2s;
+    }
+    input:focus, textarea:focus {
+      border-color: #349af3;
+      outline: none;
+      background: #eef6ff;
+    }
+    .form-btn-block {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .reserve-btn, .line-btn {
+      width: 100%;
+      display: block;
+      text-align: center;
+      font-size: 1.12em;
+      font-weight: bold;
+      border-radius: 8px;
+      padding: 15px 0;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(80,80,108,0.10);
+      letter-spacing: 1px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .reserve-btn {
+      background: linear-gradient(90deg, #349af3 60%, #ff9800 100%);
+      color: #fff;
+    }
+    .reserve-btn:hover {
+      background: linear-gradient(90deg, #ff9800 0%, #349af3 100%);
+    }
+    .line-btn {
+      background: linear-gradient(90deg, #06c755 70%, #36e37c 100%);
+      color: #fff;
+    }
+    .line-btn:hover {
+      background: linear-gradient(90deg, #36e37c 0%, #06c755 100%);
+    }
+    .company-info {
+      text-align: center;
+      font-size: 0.96em;
+      color: #349af3;
+      margin-top: 32px;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 14px;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 48 48" fill="none">
+        <circle cx="13" cy="13" r="7" fill="#349af3"/>
+        <circle cx="35" cy="13" r="7" fill="#ff9800"/>
+        <rect x="10.5" y="28" width="27" height="10" rx="5" fill="#1ea7fd"/>
+        <rect x="21" y="22" width="6" height="13" rx="3" fill="#ff9800"/>
+      </svg>
+      <span class="logo-text">Mineエージェント</span>
+    </div>
+    <div class="service-text">Ann株式会社</div>
+    <h1>面談予約・ご相談</h1>
+    <div class="caption">
+      あなたのキャリアの可能性を最大化する。<br>
+      若手が活躍する「成長企業」へ。あなたの転職をプロがサポートします。<br>
+      お好きな方法でご予約・ご相談ください。
+    </div>
+    <form>
+      <div>
+        <label for="name">氏名（必須）</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div>
+        <label for="furigana">フリガナ</label>
+        <input type="text" id="furigana" name="furigana">
+      </div>
+      <div>
+        <label for="email">メールアドレス（必須）</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div>
+        <label for="phone">電話番号（必須）</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+      <div>
+        <label for="message">相談したい内容・ご質問</label>
+        <textarea id="message" name="message" rows="3"></textarea>
+      </div>
+      <div class="form-btn-block">
+        <a class="reserve-btn" href="https://timerex.net/s/mineagent_ca_2647/20429bdf" target="_blank">Webフォームで面談予約</a>
+        <a class="line-btn" href="https://line.me/R/ti/p/@516aanuf" target="_blank">LINEでかんたん予約・相談</a>
+      </div>
+    </form>
+    <div class="company-info">Ann株式会社 &copy; 2025</div>
+  </div>
+</body>
+</html>
